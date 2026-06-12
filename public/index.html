@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Veredicto · Ángel Peralta Barba</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--w:#fff;--cr:#FDFCF9;--of:#F5F3EF;--of2:#EDEAE4;--ink:#1A1715;--ik2:#3A3530;--ik3:#6B645A;--gd:#B08D2A;--gd2:#D4AA3A;--gdm:rgba(176,141,42,.1);--gl:rgba(176,141,42,.2);--grn:#16A34A;--red:#DC2626;--bl:#2563EB;--bd:#E5E0D8;--bd2:#D5CFCA}
+body{background:var(--cr);color:var(--ink);font-family:'EB Garamond',Georgia,serif;font-size:17px;line-height:1.65}
+.sn{font-family:'Inter',sans-serif}.sf{font-family:'Playfair Display',serif}
+.view{display:none}.view.active{display:block}
+.btn{font-family:'Inter',sans-serif;font-size:.63rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;padding:7px 15px;border-radius:2px;cursor:pointer;transition:all .2s;border:1px solid var(--ink);color:var(--ink);background:transparent}
+.btn:hover{background:var(--ink);color:var(--w)}
+.bg{background:var(--gd);color:var(--w);border-color:var(--gd)}.bg:hover{background:var(--gd2)}
+.bs{font-family:'Inter',sans-serif;font-size:.56rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border:1px solid var(--bd2);color:var(--ik3);background:transparent;cursor:pointer;border-radius:2px}.bs:hover{border-color:var(--gd);color:var(--gd)}
+.pov{position:fixed;inset:0;background:rgba(26,23,21,.88);z-index:999;display:none;align-items:center;justify-content:center;backdrop-filter:blur(4px)}.pov.show{display:flex}
+.pbx{background:var(--w);border-radius:4px;padding:2.2rem 1.8rem;width:290px;text-align:center;border:1px solid var(--gl)}
+.pbx h3{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gd);margin-bottom:.3rem}
+.pbx p{font-family:'Inter',sans-serif;font-size:.68rem;color:var(--ik3);margin-bottom:1.3rem}
+.pds{display:flex;justify-content:center;gap:11px;margin-bottom:1.3rem}
+.pd{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--gd);transition:all .15s}.pd.on{background:var(--gd)}
+.pp{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;max-width:185px;margin:0 auto .7rem}
+.ppk{background:var(--of);border:1px solid var(--bd);color:var(--ink);font-family:'Playfair Display',serif;font-size:1rem;padding:9px;cursor:pointer;border-radius:2px;transition:all .15s}.ppk:hover{background:var(--gd);color:var(--w)}.ppk.w{font-family:'Inter',sans-serif;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ik3);grid-column:1/-1}
+.pe{font-family:'Inter',sans-serif;font-size:.66rem;color:#c0392b;min-height:1rem}
+.mh{background:var(--w);border-bottom:3px double var(--gd);padding:.9rem 2rem .6rem;position:sticky;top:0;z-index:200}
+.mt{display:flex;justify-content:space-between;align-items:flex-start}
+.mc{text-align:center;flex:2}.mr{flex:1;text-align:right}.ml{flex:1}
+.md{font-family:'Inter',sans-serif;font-size:.52rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ik3)}
+.mw{font-family:'Inter',sans-serif;font-size:.58rem;color:var(--ik3);margin-top:2px;display:flex;align-items:center;gap:4px;justify-content:flex-end}
+.sname{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,4.5vw,2.5rem);font-weight:700;cursor:pointer;line-height:1}
+.sby{font-family:'Inter',sans-serif;font-size:.5rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gd);margin-top:2px}
+.mn-w{display:flex;justify-content:center;gap:1rem;border-top:1px solid var(--gl);margin-top:.5rem;padding-top:.4rem;flex-wrap:wrap}
+.mn{font-family:'Inter',sans-serif;font-size:.55rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ik3);cursor:pointer;padding:2px 0;border-bottom:2px solid transparent;border-top:none;border-left:none;border-right:none;background:none;transition:all .15s}.mn:hover,.mn.on{color:var(--gd);border-bottom-color:var(--gd)}
+.sl{font-family:'Inter',sans-serif;font-size:.5rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gd);margin-bottom:.6rem;display:flex;align-items:center;gap:7px}.sl::after{content:'';flex:1;height:1px;background:var(--gl)}
+.grd{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1px;background:var(--bd)}
+.cd{background:var(--cr);padding:1.2rem;transition:background .15s;cursor:pointer}.cd:hover{background:var(--w)}
+.cd-t{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:.4rem}
+.csc{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:'Playfair Display',serif;font-size:1rem;color:var(--w)}
+.sh{background:var(--grn)}.sm{background:var(--gd)}.sl2{background:var(--red)}
+.cn{font-family:'Playfair Display',serif;font-size:1rem;line-height:1.2;margin-bottom:.15rem}
+.cl{font-family:'Inter',sans-serif;font-size:.58rem;color:var(--ik3)}
+.ctg{display:flex;gap:3px;flex-wrap:wrap;margin:.4rem 0}
+.tg{font-family:'Inter',sans-serif;font-size:.5rem;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border:1px solid var(--bd2);border-radius:2px;color:var(--ik3)}.tg.g{border-color:var(--gd);color:var(--gd)}
+.rw{background:var(--w);border:1px solid var(--bd);margin-top:.5rem;border-radius:2px;overflow:hidden}
+.rwh{font-family:'Inter',sans-serif;font-size:.52rem;letter-spacing:.1em;text-transform:uppercase;padding:.4rem .7rem;display:flex;align-items:center;gap:4px}
+.rwg{background:#F0FDF4;color:#166534;border-bottom:1px solid #BBF7D0}
+.rwb{background:#FEF2F2;color:#991B1B;border-bottom:1px solid #FECACA}
+.rwbd{padding:.5rem .7rem;font-size:.75rem;color:var(--ik3);line-height:1.6;font-style:italic}
+.clk{display:flex;gap:.4rem;margin-top:.5rem}
+.clka{font-family:'Inter',sans-serif;font-size:.55rem;color:var(--gd);text-decoration:none;padding:2px 7px;border:1px solid var(--gl);border-radius:2px;transition:all .15s}.clka:hover{background:var(--gdm)}
+.cmp iframe{width:100%;height:110px;border:none;filter:grayscale(.5) contrast(.9);margin-top:.5rem}
+.rr{display:flex;align-items:center;gap:.8rem;padding:.7rem 1rem;border-bottom:1px solid var(--bd);background:var(--cr);transition:background .15s;cursor:pointer}.rr:hover{background:var(--w)}
+.rn{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--gl);width:28px;text-align:center;flex-shrink:0}
+.rsc{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:.95rem;color:var(--w);flex-shrink:0}
+.ri{flex:1}.rnm{font-family:'Playfair Display',serif;font-size:.9rem}.rmt{font-family:'Inter',sans-serif;font-size:.55rem;color:var(--ik3)}
+.shd{padding:1.2rem 2rem;border-bottom:2px solid var(--gd)}
+.sbk{font-family:'Inter',sans-serif;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ik3);cursor:pointer;margin-bottom:.6rem;display:inline-flex;align-items:center;gap:5px;border:none;background:none;padding:0}.sbk:hover{color:var(--gd)}
+.st{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700}
+.sw{padding:1.3rem 2rem}
+.flt{display:flex;gap:.4rem;padding:.7rem 2rem;flex-wrap:wrap}
+.fb{font-family:'Inter',sans-serif;font-size:.55rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border:1px solid var(--bd2);background:transparent;color:var(--ik3);cursor:pointer;border-radius:20px;transition:all .15s}.fb:hover,.fb.on{border-color:var(--gd);color:var(--gd);background:var(--gdm)}
+.art-c{background:var(--cr);padding:1.2rem;border-bottom:1px solid var(--bd);cursor:pointer;transition:background .15s}.art-c:hover{background:var(--w)}
+.art-k{font-family:'Inter',sans-serif;font-size:.5rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gd);margin-bottom:.4rem;display:flex;align-items:center;gap:6px}.art-k::before{content:'';width:14px;height:1px;background:var(--gd)}
+.art-t{font-family:'Playfair Display',serif;font-size:1.05rem;line-height:1.2;margin-bottom:.2rem}
+.art-e{font-size:.82rem;color:var(--ik3);line-height:1.65;margin-bottom:.5rem}
+.art-m{font-family:'Inter',sans-serif;font-size:.52rem;color:var(--ik3)}
+.aw{max-width:660px;margin:0 auto;padding:2.5rem 2rem}
+.ah1{font-family:'Playfair Display',serif;font-size:1.8rem;line-height:1.1;margin-bottom:.5rem}
+.adk{font-size:1rem;color:var(--ik2);font-style:italic;line-height:1.7;margin-bottom:1rem;border-left:3px solid var(--gd);padding-left:.9rem}
+.ameta{font-family:'Inter',sans-serif;font-size:.6rem;color:var(--ik3);margin-bottom:1.5rem;padding-bottom:.8rem;border-bottom:1px solid var(--bd)}
+.abdy{font-size:1rem;line-height:1.85;color:var(--ik2)}.abdy p{margin-bottom:1.1rem}
+.sello{border-top:3px double var(--gd);border-bottom:3px double var(--gd);padding:2rem;text-align:center;background:var(--w)}
+.sr{width:60px;height:60px;border-radius:50%;border:1.5px solid var(--gd);display:flex;align-items:center;justify-content:center;margin:0 auto .5rem}.srl{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gd)}
+.snm{font-family:'Inter',sans-serif;font-size:.52rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ik3)}
+.stg{font-family:'Playfair Display',serif;font-size:1rem;font-style:italic;margin:.3rem 0}
+.sbio{font-size:.82rem;color:var(--ik3);max-width:380px;margin:.3rem auto 0;line-height:1.75}
+footer{background:var(--ink);color:rgba(255,255,255,.4);padding:1.1rem 2rem;display:flex;justify-content:space-between;align-items:center;font-family:'Inter',sans-serif;font-size:.55rem;flex-wrap:wrap;gap:.4rem}
+.ftn{font-family:'Playfair Display',serif;color:var(--gd);font-size:.82rem}
+.ew{max-width:780px;margin:0 auto;padding:1.5rem}
+.pnl{background:var(--w);border:1px solid var(--bd);padding:1.1rem;margin-bottom:.9rem}
+.pt{font-family:'Inter',sans-serif;font-size:.53rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gd);margin-bottom:.8rem;font-weight:600}
+.fgd{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:.6rem}
+.fg{display:flex;flex-direction:column;gap:3px}.fu{grid-column:1/-1}
+label{font-family:'Inter',sans-serif;font-size:.53rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ik3);font-weight:500}
+input,textarea,select{background:var(--of);border:1px solid var(--bd);border-radius:2px;color:var(--ink);font-family:'EB Garamond',serif;font-size:.88rem;padding:6px 8px;width:100%;outline:none;transition:border-color .2s}
+input:focus,textarea:focus,select:focus{border-color:var(--gd)}
+textarea{resize:vertical;min-height:55px;line-height:1.5}
+.ac{background:var(--of);border:1px solid var(--bd);margin-bottom:.3rem;overflow:hidden}
+.acH{display:flex;justify-content:space-between;align-items:center;padding:.5rem .8rem;cursor:pointer;font-size:.82rem}.acH:hover{background:var(--of2)}
+.acB{padding:.8rem;border-top:1px solid var(--bd);display:none}.acB.open{display:block}
+.adc{text-align:center;padding:.6rem 0 .2rem}
+.aib{background:linear-gradient(135deg,var(--ink),#2A2520);padding:1.2rem;margin-bottom:.9rem;color:var(--w);border-radius:2px}
+.aib .pt{color:var(--gd2)}
+.aid{font-family:'Inter',sans-serif;font-size:.7rem;color:rgba(255,255,255,.5);line-height:1.5;margin-bottom:.7rem}
+.ais{font-family:'Inter',sans-serif;font-size:.65rem;padding:.5rem;border-radius:2px;margin-top:.5rem;line-height:1.5;max-height:180px;overflow-y:auto;white-space:pre-wrap}
+.aok{background:rgba(22,163,74,.12);color:#4ADE80}.ald{background:rgba(37,99,235,.12);color:#93C5FD}.aer{background:rgba(220,38,38,.12);color:#FCA5A5}
+.loading{text-align:center;padding:3rem;font-family:'Inter',sans-serif;font-size:.75rem;color:var(--ik3)}
+</style>
+</head>
+<body>
+<div class="pov" id="pov"><div class="pbx"><h3>Editor privado</h3><p>Introduce tu PIN</p>
+<div class="pds"><div class="pd" id="d0"></div><div class="pd" id="d1"></div><div class="pd" id="d2"></div><div class="pd" id="d3"></div></div>
+<div class="pp"><button class="ppk" onclick="pk('1')">1</button><button class="ppk" onclick="pk('2')">2</button><button class="ppk" onclick="pk('3')">3</button><button class="ppk" onclick="pk('4')">4</button><button class="ppk" onclick="pk('5')">5</button><button class="ppk" onclick="pk('6')">6</button><button class="ppk" onclick="pk('7')">7</button><button class="ppk" onclick="pk('8')">8</button><button class="ppk" onclick="pk('9')">9</button><button class="ppk" onclick="pk('←')">←</button><button class="ppk" onclick="pk('0')">0</button><button class="ppk w" onclick="document.getElementById('pov').classList.remove('show')">Cancelar</button></div>
+<div class="pe" id="pe"></div></div></div>
+
+<header class="mh"><div class="mt"><div class="ml"><div class="md sn">Edición digital</div></div><div class="mc"><div class="sname" onclick="goHome()">El Veredicto</div><div class="sby">por Ángel Peralta Barba · Huelva</div></div><div class="mr"><div class="md sn" id="mhd"></div><div class="mw" id="mhw">⛅</div></div></div>
+<nav class="mn-w">
+<button class="mn on" id="mn-home" onclick="goHome()">Portada</button>
+<button class="mn" id="mn-articulos" onclick="goSec('articulos')">Artículos</button>
+<button class="mn" id="mn-cronicas" onclick="goSec('cronicas')">Crónicas</button>
+<button class="mn" id="mn-editoriales" onclick="goSec('editoriales')">Editoriales</button>
+<button class="mn" id="mn-rest" onclick="goSec('rest')">Restaurantes</button>
+<button class="mn" id="mn-hotel" onclick="goSec('hotel')">Hoteles</button>
+</nav></header>
+
+<div id="view-home" class="view active">
+<div style="padding:1.5rem 2rem"><div class="sl">Artículo del día</div><div id="hfeat"></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0"><div><div class="sl">Últimas crónicas</div><div id="hcron"></div></div><div><div class="sl">Últimos editoriales</div><div id="hedit"></div></div></div>
+<div class="sl">Top 10 restaurantes</div><div id="hrest"></div>
+<div style="margin-top:1.5rem"><div class="sl">Top 10 hoteles</div><div id="hhotel"></div></div></div>
+<div class="sello"><div class="sr"><span class="srl">Á</span></div><div class="snm">Ángel Peralta Barba</div><div class="stg">Donde el periodismo veraz cobra importancia</div><p class="sbio">Onubense. Periodista. Crítico gastronómico y, sobre todo, honesto.</p></div>
+<footer><div class="ftn">El Veredicto</div><div>© 2026 Ángel Peralta Barba · Huelva</div></footer>
+</div>
+
+<div id="view-sec" class="view"></div>
+<div id="view-art" class="view"></div>
+
+<div id="view-ed" class="view"><div class="ew">
+<h2 class="sf" style="font-size:1.2rem;margin-bottom:.2rem">Panel editorial</h2>
+<p class="sn" style="font-size:.68rem;color:var(--ik3);margin-bottom:1rem">E·E·E para salir</p>
+<div class="aib"><div class="pt">✍️ IA periodística</div><p class="aid">Genera artículos con estilo joven y directo.</p>
+<div style="display:flex;gap:.4rem;flex-wrap:wrap">
+<select id="aiat" style="padding:5px 7px;border-radius:2px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:var(--w);font-family:'Inter',sans-serif;font-size:.68rem"><option value="articulo">Artículo</option><option value="cronica">Crónica</option><option value="editorial">Editorial</option></select>
+<input id="aitp" placeholder="Tema (vacío=última hora)" style="flex:1;min-width:120px;padding:5px 7px;border-radius:2px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:var(--w);font-family:'Inter',sans-serif;font-size:.68rem">
+<button class="btn bg" id="aiab" onclick="aiArt()">✍️ Redactar</button>
+</div><div id="aias"></div></div>
+<div class="pnl"><div class="pt">Artículos / Crónicas / Editoriales</div><div id="arted"></div>
+<div class="adc"><button class="btn bg" onclick="addArt()">+ Nuevo manual</button></div></div>
+<div class="aib"><div class="pt">🔍 IA — Buscar establecimientos</div><p class="aid">Busca restaurantes/hoteles y genera calificaciones editoriales propias.</p>
+<div style="display:flex;gap:.4rem;flex-wrap:wrap">
+<select id="ait2" style="padding:5px 7px;border-radius:2px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:var(--w);font-family:'Inter',sans-serif;font-size:.68rem"><option value="rest">Restaurantes</option><option value="hotel">Hoteles</option></select>
+<input id="aic2" placeholder="Ciudad" style="flex:1;min-width:100px;padding:5px 7px;border-radius:2px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:var(--w);font-family:'Inter',sans-serif;font-size:.68rem">
+<button class="btn bg" id="aisb" onclick="aiSrch()">🔍 Buscar</button>
+</div><div id="ais2"></div></div>
+<div class="pnl"><div class="pt">Establecimientos</div><div id="ested"></div></div>
+<div style="text-align:right;padding-bottom:1.5rem"><button class="btn" onclick="lockEd()">Cerrar editor</button></div>
+</div></div>
+
+<script>
+const PIN='1971',CN={articulo:'Artículo',cronica:'Crónica',editorial:'Editorial'};
+const RC=['Calidad comida','Presentación','Servicio','Ambiente','Precio-calidad','Limpieza','Bebidas','Originalidad','Espera','General'];
+const HC=['Limpieza','Cama','Ubicación','Personal','Desayuno','Precio-calidad','Ruido','Instalaciones','WiFi','General'];
+let buf='',eC=0,eTm=null,cT='rest',cC='Todas',arts=[],I=[];
+
+const apiFetch=(path,opts={})=>fetch('/.netlify/functions/'+path,opts).then(async r=>{if(!r.ok)throw new Error(await r.text());return r.json();});
+const apiGet=p=>apiFetch(p);
+const apiPost=(p,d)=>apiFetch(p,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
+const apiPut=(p,d)=>apiFetch(p,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
+const apiDel=(p,id)=>apiFetch(p+'?id='+id,{method:'DELETE'});
+
+async function loadData(){
+  try{[arts,I]=await Promise.all([apiGet('articles'),apiGet('items')]);}
+  catch(e){console.error('Error cargando datos:',e);}
+}
+
+const now=new Date();
+document.getElementById('mhd').textContent=now.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).replace(/^\w/,c=>c.toUpperCase());
+(async()=>{try{const r=await fetch('https://api.open-meteo.com/v1/forecast?latitude=37.26&longitude=-6.95&current_weather=true');const d=await r.json();const t=d.current_weather.temperature;const ic={0:'☀️',1:'🌤️',2:'⛅',3:'☁️',45:'🌫️',51:'🌦️',61:'🌧️',95:'⛈️'};document.getElementById('mhw').innerHTML=`${ic[d.current_weather.weathercode]||'🌡️'} ${t}°C · Huelva`;}catch(e){}})();
+
+document.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='e'){eC++;clearTimeout(eTm);eTm=setTimeout(()=>eC=0,600);if(eC>=3){eC=0;if(document.getElementById('view-ed').classList.contains('active'))lockEd();else{buf='';updD();document.getElementById('pe').textContent='';document.getElementById('pov').classList.add('show');}}}});
+function pk(k){if(k==='←'){buf=buf.slice(0,-1);updD();return;}if(buf.length>=4)return;buf+=k;updD();if(buf.length===4)setTimeout(()=>{if(buf===PIN){document.getElementById('pov').classList.remove('show');openEd();}else{document.getElementById('pe').textContent='PIN incorrecto';buf='';updD();}},180);}
+function updD(){for(let i=0;i<4;i++)document.getElementById('d'+i).classList.toggle('on',i<buf.length);}
+
+function sv(id){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));document.getElementById('view-'+id).classList.add('active');window.scrollTo(0,0);document.querySelectorAll('.mn').forEach(m=>m.classList.remove('on'));}
+function goHome(){sv('home');document.getElementById('mn-home').classList.add('on');renderHome();}
+function goSec(t){sv('sec');cT=t;cC='Todas';const m=document.getElementById('mn-'+t);if(m)m.classList.add('on');renderSec();}
+function openEd(){sv('ed');renderEd();}
+function lockEd(){goHome();}
+function scC(s){return s>=8.5?'sh':s>=7?'sm':'sl2';}
+function cL(t){return t==='rest'?RC:HC;}
+function esc(s){return String(s||'').replace(/"/g,'&quot;').replace(/</g,'&lt;');}
+
+function renderHome(){
+  const feat=[...arts].sort((a,b)=>b.id-a.id)[0];
+  document.getElementById('hfeat').innerHTML=feat?`<div style="cursor:pointer" onclick="openArt(${feat.id})"><div class="art-k">${CN[feat.type]||''}</div><h2 class="sf" style="font-size:1.6rem;line-height:1.1;margin-bottom:.4rem">${feat.title}</h2>${feat.deck?`<p style="font-style:italic;color:var(--ik2);margin-bottom:.5rem">${feat.deck}</p>`:''}<p style="font-size:.85rem;color:var(--ik3);line-height:1.7">${(feat.body||'').substring(0,250)}...</p><div class="sn" style="font-size:.52rem;color:var(--ik3);margin-top:.5rem">Ángel Peralta · ${feat.date||'Hoy'}</div></div>`:'';
+  const crons=arts.filter(a=>a.type==='cronica').slice(-3).reverse();
+  document.getElementById('hcron').innerHTML=crons.length?crons.map(a=>`<div style="padding:.5rem 0;border-bottom:1px solid var(--bd);cursor:pointer" onclick="openArt(${a.id})"><div class="sf" style="font-size:.9rem;line-height:1.2">${a.title}</div><div class="sn" style="font-size:.5rem;color:var(--ik3);margin-top:2px">${a.date||''}</div></div>`).join(''):'';
+  const edits=arts.filter(a=>a.type==='editorial').slice(-3).reverse();
+  document.getElementById('hedit').innerHTML=edits.length?edits.map(a=>`<div style="padding:.5rem 0;border-bottom:1px solid var(--bd);cursor:pointer" onclick="openArt(${a.id})"><div class="sf" style="font-size:.9rem;line-height:1.2">${a.title}</div><div class="sn" style="font-size:.5rem;color:var(--ik3);margin-top:2px">${a.date||''}</div></div>`).join(''):'';
+  const rests=[...I].filter(i=>i.type==='rest').sort((a,b)=>b.score-a.score).slice(0,10);
+  const hotels=[...I].filter(i=>i.type==='hotel').sort((a,b)=>b.score-a.score).slice(0,10);
+  document.getElementById('hrest').innerHTML=rests.map((r,i)=>rkH(r,i+1)).join('');
+  document.getElementById('hhotel').innerHTML=hotels.map((h,i)=>rkH(h,i+1)).join('');
+}
+function rkH(it,n){
+  const lb=cL(it.type),cats=it.cats||{};
+  const top=Object.entries(cats).sort(([,a],[,b])=>b-a).slice(0,2).map(([k])=>lb[k]);
+  const low=Object.entries(cats).sort(([,a],[,b])=>a-b).slice(0,1).map(([k])=>lb[k]);
+  return `<div class="rr" onclick="cT='${it.type}';cC='Todas';goSec('${it.type}')"><div class="rn">${n}</div><div class="rsc ${scC(it.score)}">${it.score}</div><div class="ri"><div class="rnm">${it.name}</div><div class="rmt">${it.city} · ${it.cuisine||it.stars+'★'} · ${it.price||''}</div><div style="display:flex;gap:3px;flex-wrap:wrap;margin-top:2px">${top.map(c=>`<span class="sn" style="font-size:.48rem;background:#D1FAE5;color:#065F46;padding:1px 5px;border-radius:2px">▲ ${c}</span>`).join('')}${low.map(c=>`<span class="sn" style="font-size:.48rem;background:#FEE2E2;color:#991B1B;padding:1px 5px;border-radius:2px">▼ ${c}</span>`).join('')}</div></div></div>`;
+}
+
+function renderSec(){
+  const isArt=['articulos','cronicas','editoriales'].includes(cT);
+  if(isArt){renderArtSec();return;}
+  const its=[...I].filter(i=>i.type===cT).sort((a,b)=>b.score-a.score);
+  const cities=['Todas',...new Set(its.map(i=>i.city))];
+  const filtered=cC==='Todas'?its:its.filter(i=>i.city===cC);
+  const title=cT==='rest'?'Restaurantes':'Hoteles';
+  document.getElementById('view-sec').innerHTML=`<div class="shd"><button class="sbk" onclick="goHome()">← Portada</button><h2 class="st">${title}</h2></div><div class="flt">${cities.map(c=>`<button class="fb${c===cC?' on':''}" onclick="cC='${c}';renderSec()">${c}</button>`).join('')}</div><div class="sw"><div class="grd">${filtered.map(cdH).join('')}</div></div>`;
+}
+function renderArtSec(){
+  const typeMap={articulos:'articulo',cronicas:'cronica',editoriales:'editorial'};
+  const type=typeMap[cT];
+  const its=arts.filter(a=>a.type===type).sort((a,b)=>b.id-a.id);
+  const titles={articulos:'Artículos',cronicas:'Crónicas',editoriales:'Editoriales'};
+  document.getElementById('view-sec').innerHTML=`<div class="shd"><button class="sbk" onclick="goHome()">← Portada</button><h2 class="st">${titles[cT]||cT}</h2></div><div class="sw">${its.length?its.map(a=>`<div class="art-c" onclick="openArt(${a.id})"><div class="art-k">${CN[a.type]||''}</div><div class="art-t">${a.title}</div><p class="art-e">${(a.body||'').substring(0,150)}...</p><div class="art-m">${a.date||''}</div></div>`).join(''):'<p class="sn" style="font-size:.78rem;color:var(--ik3);text-align:center;padding:2rem">Sin publicaciones aún.</p>'}</div>`;
+}
+
+function cdH(it){
+  const lb=cL(it.type),cats=it.cats||{};
+  const top3=Object.entries(cats).sort(([,a],[,b])=>b-a).slice(0,3);
+  const low2=Object.entries(cats).sort(([,a],[,b])=>a-b).slice(0,2);
+  const isGood=it.score>=8;
+  const mQ=encodeURIComponent(it.name+', '+it.city);
+  const lks=[];
+  if(it.links?.book)lks.push(`<a class="clka" href="${it.links.book}" target="_blank">Booking</a>`);
+  if(it.links?.trip)lks.push(`<a class="clka" href="${it.links.trip}" target="_blank">TripAdvisor</a>`);
+  if(it.links?.fork)lks.push(`<a class="clka" href="${it.links.fork}" target="_blank">TheFork</a>`);
+  return `<div class="cd"><div class="cd-t"><div><div class="cn">${it.name}</div><div class="cl sn">📍 ${it.city}</div></div><div class="csc ${scC(it.score)}">${it.score}</div></div><div class="ctg">${it.cuisine?`<span class="tg g">${it.cuisine}</span>`:''}<span class="tg">${it.price||''}</span>${it.stars?`<span class="tg">${'★'.repeat(it.stars)}</span>`:''}</div><div class="sn" style="font-size:.52rem;color:var(--ik3);margin:.4rem 0">${top3.map(([k,v])=>`<span style="margin-right:5px"><span style="color:var(--grn)">▲</span> ${lb[k]}:${v}</span>`).join('')}<br>${low2.map(([k,v])=>`<span style="margin-right:5px"><span style="color:var(--red)">▼</span> ${lb[k]}:${v}</span>`).join('')}</div>${it.bestRev||it.worstRev?`<div class="rw">${isGood&&it.bestRev?`<div class="rwh rwg">✦ Mejor reseña</div><div class="rwbd">"${it.bestRev}"</div>`:!isGood&&it.worstRev?`<div class="rwh rwb">✦ Peor reseña</div><div class="rwbd">"${it.worstRev}"</div>`:''}${isGood&&it.worstRev?`<div class="rwh rwb">✦ Pero ojo…</div><div class="rwbd">"${it.worstRev}"</div>`:''}</div>`:''} ${lks.length?`<div class="clk">${lks.join('')}</div>`:''}<div class="cmp"><iframe src="https://maps.google.com/maps?q=${mQ}&output=embed" loading="lazy"></iframe></div></div>`;
+}
+
+function openArt(id){
+  const a=arts.find(x=>x.id===id);if(!a)return;sv('art');
+  const bH=(a.body||'').split('\n').filter(p=>p.trim()).map(p=>`<p>${p}</p>`).join('');
+  document.getElementById('view-art').innerHTML=`<div class="aw"><button class="sbk" onclick="goHome()">← Portada</button><div class="art-k" style="margin-top:1rem">${CN[a.type]||''}</div><h1 class="ah1">${a.title}</h1>${a.deck?`<div class="adk">${a.deck}</div>`:''}<div class="ameta sn">Ángel Peralta Barba · ${a.date||'Hoy'}</div><div class="abdy">${bH}</div></div>`;
+}
+
+function renderEd(){
+  document.getElementById('arted').innerHTML=arts.length?[...arts].sort((a,b)=>b.id-a.id).map(a=>`<div class="ac"><div class="acH" onclick="tog('ae${a.id}')"><span><strong class="sf">${a.title||'(Sin título)'}</strong> <span class="sn" style="font-size:.58rem;color:var(--ik3)">${CN[a.type]||''} · ${a.date||''}</span></span><button class="bs" style="color:var(--red);border-color:var(--red)" onclick="event.stopPropagation();delArt(${a.id})">✕</button></div><div class="acB" id="ae${a.id}"><div class="fgd"><div class="fg"><label>Título</label><input value="${esc(a.title)}" oninput="arts.find(x=>x.id===${a.id}).title=this.value"></div><div class="fg"><label>Tipo</label><select oninput="arts.find(x=>x.id===${a.id}).type=this.value"><option value="articulo"${a.type==='articulo'?' selected':''}>Artículo</option><option value="cronica"${a.type==='cronica'?' selected':''}>Crónica</option><option value="editorial"${a.type==='editorial'?' selected':''}>Editorial</option></select></div><div class="fg fu"><label>Entradilla</label><input value="${esc(a.deck||'')}" oninput="arts.find(x=>x.id===${a.id}).deck=this.value"></div><div class="fg fu"><label>Cuerpo</label><textarea rows="6" oninput="arts.find(x=>x.id===${a.id}).body=this.value">${esc(a.body)}</textarea></div><div class="fg"><label>Fecha</label><input value="${esc(a.date||'')}" oninput="arts.find(x=>x.id===${a.id}).date=this.value"></div></div><div style="text-align:right;margin-top:.5rem"><button class="btn bg" onclick="saveArt(${a.id})">Guardar</button></div></div></div>`).join(''):'<p class="sn" style="font-size:.72rem;color:var(--ik3)">Sin artículos aún.</p>';
+  document.getElementById('ested').innerHTML=[...I].sort((a,b)=>b.score-a.score).map(it=>`<div class="ac"><div class="acH" onclick="tog('e${it.id}')"><span style="font-size:.82rem"><strong>${it.name}</strong> <span style="color:var(--ik3)">${it.city} · ${it.score}</span></span><button class="bs" style="color:var(--red);border-color:var(--red)" onclick="event.stopPropagation();delItem(${it.id})">✕</button></div><div class="acB" id="e${it.id}"><div class="fgd"><div class="fg"><label>Nombre</label><input value="${esc(it.name)}" oninput="I.find(x=>x.id===${it.id}).name=this.value"></div><div class="fg"><label>Ciudad</label><input value="${esc(it.city)}" oninput="I.find(x=>x.id===${it.id}).city=this.value"></div><div class="fg"><label>Nota</label><input type="number" step="0.1" min="0" max="10" value="${it.score}" oninput="I.find(x=>x.id===${it.id}).score=parseFloat(this.value)||0"></div><div class="fg"><label>Precio</label><input value="${esc(it.price||'')}" oninput="I.find(x=>x.id===${it.id}).price=this.value"></div><div class="fg fu"><label>Mejor reseña</label><textarea oninput="I.find(x=>x.id===${it.id}).bestRev=this.value">${esc(it.bestRev||'')}</textarea></div><div class="fg fu"><label>Peor reseña</label><textarea oninput="I.find(x=>x.id===${it.id}).worstRev=this.value">${esc(it.worstRev||'')}</textarea></div></div><div style="text-align:right;margin-top:.5rem"><button class="btn bg" onclick="saveItem(${it.id})">Guardar</button></div></div></div>`).join('');
+}
+
+function tog(id){document.getElementById(id)?.classList.toggle('open');}
+
+async function addArt(){
+  const d=now.toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});
+  const created=await apiPost('articles',{type:'articulo',title:'',deck:'',body:'',date:d});
+  arts.push(created);renderEd();
+}
+async function delArt(id){arts=arts.filter(x=>x.id!==id);renderEd();await apiDel('articles',id);}
+async function saveArt(id){
+  const a=arts.find(x=>x.id===id);if(!a)return;
+  try{await apiPut('articles',a);showToast('Guardado');}catch(e){showToast('Error: '+e.message,true);}
+}
+async function delItem(id){I=I.filter(x=>x.id!==id);renderEd();await apiDel('items',id);}
+async function saveItem(id){
+  const it=I.find(x=>x.id===id);if(!it)return;
+  try{await apiPut('items',it);showToast('Guardado');}catch(e){showToast('Error: '+e.message,true);}
+}
+
+function showToast(msg,err=false){
+  let t=document.getElementById('_toast');
+  if(!t){t=document.createElement('div');t.id='_toast';t.style.cssText='position:fixed;bottom:1.5rem;right:1.5rem;font-family:Inter,sans-serif;font-size:.65rem;padding:.5rem 1rem;border-radius:2px;z-index:9999;transition:opacity .3s';document.body.appendChild(t);}
+  t.textContent=msg;t.style.background=err?'#DC2626':'#16A34A';t.style.color='#fff';t.style.opacity='1';
+  clearTimeout(t._tm);t._tm=setTimeout(()=>t.style.opacity='0',2200);
+}
+
+async function aiArt(){
+  const type=document.getElementById('aiat').value,topic=document.getElementById('aitp').value;
+  const btn=document.getElementById('aiab'),st=document.getElementById('aias');
+  btn.disabled=true;btn.textContent='✍️ Redactando...';
+  st.innerHTML='<div class="ais ald">Conectando con la IA...</div>';
+  try{
+    const art=await apiPost('ai-article',{type,topic});
+    const date=now.toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});
+    const created=await apiPost('articles',{type,title:art.title||'Sin título',deck:art.deck||'',body:art.body||'',date});
+    arts.push(created);
+    st.innerHTML=`<div class="ais aok">✅ Publicado: "${art.title}"</div>`;
+    renderEd();
+  }catch(err){st.innerHTML=`<div class="ais aer">❌ ${err.message}</div>`;}
+  btn.disabled=false;btn.textContent='✍️ Redactar';
+}
+
+async function aiSrch(){
+  const type=document.getElementById('ait2').value,city=document.getElementById('aic2').value||'Huelva';
+  const btn=document.getElementById('aisb'),st=document.getElementById('ais2');
+  btn.disabled=true;btn.textContent='🔄 Buscando...';
+  st.innerHTML=`<div class="ais ald">Buscando en ${city}...</div>`;
+  const existing=I.filter(i=>i.type===type).map(i=>i.name).join(', ');
+  try{
+    const ni=await apiPost('ai-search',{type,city,existing});
+    let added=0;
+    if(Array.isArray(ni)){for(const n of ni){if(n.name&&!I.find(i=>i.name===n.name)){const c=await apiPost('items',{type,...n,links:{}});I.push(c);added++;}}}
+    st.innerHTML=`<div class="ais aok">✅ +${added} añadidos en ${city}</div>`;
+    renderEd();
+  }catch(err){st.innerHTML=`<div class="ais aer">❌ ${err.message}</div>`;}
+  btn.disabled=false;btn.textContent='🔍 Buscar';
+}
+
+loadData().then(renderHome);
+</script>
+</body>
+</html>

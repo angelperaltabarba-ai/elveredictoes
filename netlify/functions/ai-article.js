@@ -1,0 +1,34 @@
+async function callClaude(apiKey, messages) {
+  const r = await fetch('https://api.anthropic.com/v1/messages', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'x-api-key': apiKey, 'anthropic-version': '2023-06-01' },
+    body: JSON.stringify({ model: 'claude-haiku-4-5-20251001', max_tokens: 2000, tools: [{ type: 'web_search_20250305', name: 'web_search' }], messages })
+  });
+  if (!r.ok) { const err = await r.json().catch(() => ({})); throw new Error(err.error?.message || `HTTP ${r.status}`); }
+  return r.json();
+}
+
+exports.handler = async (event) => {
+  if (event.httpMethod !== 'POST') return { statusCode: 405, body: 'Method not allowed' };
+  const apiKey = process.env.ANTHROPIC_API_KEY;
+  if (!apiKey) return { statusCode: 500, body: JSON.stringify({ error: 'ANTHROPIC_API_KEY no configurada' }) };
+  const { type, topic } = JSON.parse(event.body || '{}');
+  const labels = { articulo: 'artículo', cronica: 'crónica', editorial: 'editorial' };
+  const tl = labels[type] || 'artículo';
+  const tp = topic ? `sobre: ${topic}` : 'sobre la noticia más relevante de hoy en España';
+  const prompt = `Eres un periodista joven y brillante. Escribe un ${tl} ${tp}. Estilo: frases cortas, ritmo ágil, datos con opinión informada. Busca en internet antes. Responde SOLO en JSON sin backticks: {"title":"titular","deck":"entradilla 1-2 frases","body":"cuerpo (mín 4 párrafos, separados por \\n\\n)"}`;
+  let messages = [{ role: 'user', content: prompt }];
+  let finalText = '';
+  try {
+    for (let i = 0; i < 6; i++) {
+      const d = await callClaude(apiKey, messages);
+      if (d.stop_reason === 'tool_use') {
+        const toolResults = d.content.filter(b => b.type === 'tool_use').map(b => ({ type: 'tool_result', tool_use_id: b.id, content: '' }));
+        messages.push({ role: 'assistant', content: d.content });
+        messages.push({ role: 'user', content: toolResults });
+      } else { finalText = d.content.filter(b => b.type === 'text').map(b => b.text).join('\n'); break; }
+    }
+    const art = JSON.parse(finalText.replace(/```json|```/g, '').trim());
+    return { statusCode: 200, body: JSON.stringify(art) };
+  } catch (e) { return { statusCode: 500, body: JSON.stringify({ error: e.message }) }; }
+};
