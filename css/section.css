@@ -1,0 +1,45 @@
+/* === VISTA DE SECCIÓN (listados y filtros) === */
+
+.shd {
+  padding: 1.2rem 2rem;
+  border-bottom: 2px solid var(--gd);
+}
+
+.sbk {
+  font-family: var(--font-sans);
+  font-size: .58rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ik3);
+  cursor: pointer;
+  margin-bottom: .6rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: none;
+  background: none;
+  padding: 0;
+}
+.sbk:hover { color: var(--gd); }
+
+.st { font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; }
+
+.sw { padding: 1.3rem 2rem; }
+
+/* Filtros de ciudad */
+.flt { display: flex; gap: .4rem; padding: .7rem 2rem; flex-wrap: wrap; }
+.fb {
+  font-family: var(--font-sans);
+  font-size: .55rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  border: 1px solid var(--bd2);
+  background: transparent;
+  color: var(--ik3);
+  cursor: pointer;
+  border-radius: 20px;
+  transition: all .15s;
+}
+.fb:hover,
+.fb.on { border-color: var(--gd); color: var(--gd); background: var(--gdm); }

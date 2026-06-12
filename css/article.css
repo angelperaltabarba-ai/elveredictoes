@@ -1,0 +1,55 @@
+/* === LISTADO Y LECTURA DE ARTÍCULOS === */
+
+/* Ítem de artículo en listado */
+.art-c {
+  background: var(--cr);
+  padding: 1.2rem;
+  border-bottom: 1px solid var(--bd);
+  cursor: pointer;
+  transition: background .15s;
+}
+.art-c:hover { background: var(--w); }
+
+.art-k {
+  font-family: var(--font-sans);
+  font-size: .5rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--gd);
+  margin-bottom: .4rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.art-k::before { content: ''; width: 14px; height: 1px; background: var(--gd); }
+
+.art-t { font-family: var(--font-display); font-size: 1.05rem; line-height: 1.2; margin-bottom: .2rem; }
+.art-e { font-size: .82rem; color: var(--ik3); line-height: 1.65; margin-bottom: .5rem; }
+.art-m { font-family: var(--font-sans); font-size: .52rem; color: var(--ik3); }
+
+/* Vista de lectura completa */
+.aw { max-width: 660px; margin: 0 auto; padding: 2.5rem 2rem; }
+
+.ah1 { font-family: var(--font-display); font-size: 1.8rem; line-height: 1.1; margin-bottom: .5rem; }
+
+.adk {
+  font-size: 1rem;
+  color: var(--ik2);
+  font-style: italic;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  border-left: 3px solid var(--gd);
+  padding-left: .9rem;
+}
+
+.ameta {
+  font-family: var(--font-sans);
+  font-size: .6rem;
+  color: var(--ik3);
+  margin-bottom: 1.5rem;
+  padding-bottom: .8rem;
+  border-bottom: 1px solid var(--bd);
+}
+
+.abdy          { font-size: 1rem; line-height: 1.85; color: var(--ik2); }
+.abdy p        { margin-bottom: 1.1rem; }

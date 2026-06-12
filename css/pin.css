@@ -1,0 +1,82 @@
+/* === MODAL PIN DE ACCESO === */
+
+.pov {
+  position: fixed;
+  inset: 0;
+  background: rgba(26,23,21,.88);
+  z-index: 999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+}
+.pov.show { display: flex; }
+
+.pbx {
+  background: var(--w);
+  border-radius: 4px;
+  padding: 2.2rem 1.8rem;
+  width: 290px;
+  text-align: center;
+  border: 1px solid var(--gl);
+}
+.pbx h3 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--gd);
+  margin-bottom: .3rem;
+}
+.pbx p {
+  font-family: var(--font-sans);
+  font-size: .68rem;
+  color: var(--ik3);
+  margin-bottom: 1.3rem;
+}
+
+/* Indicadores de dígito */
+.pds { display: flex; justify-content: center; gap: 11px; margin-bottom: 1.3rem; }
+.pd {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1.5px solid var(--gd);
+  transition: all .15s;
+}
+.pd.on { background: var(--gd); }
+
+/* Teclado numérico */
+.pp {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  max-width: 185px;
+  margin: 0 auto .7rem;
+}
+.ppk {
+  background: var(--of);
+  border: 1px solid var(--bd);
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  padding: 9px;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: all .15s;
+}
+.ppk:hover { background: var(--gd); color: var(--w); }
+.ppk.w {
+  font-family: var(--font-sans);
+  font-size: .6rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ik3);
+  grid-column: 1 / -1;
+}
+
+/* Mensaje de error */
+.pe {
+  font-family: var(--font-sans);
+  font-size: .66rem;
+  color: #c0392b;
+  min-height: 1rem;
+}

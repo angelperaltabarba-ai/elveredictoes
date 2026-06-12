@@ -1,0 +1,81 @@
+/* === CABECERA Y NAVEGACIÓN === */
+
+.mh {
+  background: var(--w);
+  border-bottom: 3px double var(--gd);
+  padding: .9rem 2rem .6rem;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+}
+
+.mt { display: flex; justify-content: space-between; align-items: flex-start; }
+
+.mc { text-align: center; flex: 2; }
+.mr { flex: 1; text-align: right; }
+.ml { flex: 1; }
+
+.md {
+  font-family: var(--font-sans);
+  font-size: .52rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--ik3);
+}
+
+.mw {
+  font-family: var(--font-sans);
+  font-size: .58rem;
+  color: var(--ik3);
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  justify-content: flex-end;
+}
+
+.sname {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 4.5vw, 2.5rem);
+  font-weight: 700;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.sby {
+  font-family: var(--font-sans);
+  font-size: .5rem;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--gd);
+  margin-top: 2px;
+}
+
+/* Barra de navegación */
+.mn-w {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  border-top: 1px solid var(--gl);
+  margin-top: .5rem;
+  padding-top: .4rem;
+  flex-wrap: wrap;
+}
+
+.mn {
+  font-family: var(--font-sans);
+  font-size: .55rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ik3);
+  cursor: pointer;
+  padding: 2px 0;
+  border-bottom: 2px solid transparent;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  background: none;
+  transition: all .15s;
+}
+.mn:hover,
+.mn.on { color: var(--gd); border-bottom-color: var(--gd); }

@@ -1,0 +1,113 @@
+/* === PORTADA: SELLO, RANKINGS Y FOOTER === */
+
+/* Separador de sección */
+.sl {
+  font-family: var(--font-sans);
+  font-size: .5rem;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--gd);
+  margin-bottom: .6rem;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.sl::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--gl);
+}
+
+/* Fila de ranking */
+.rr {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  padding: .7rem 1rem;
+  border-bottom: 1px solid var(--bd);
+  background: var(--cr);
+  transition: background .15s;
+  cursor: pointer;
+}
+.rr:hover { background: var(--w); }
+
+.rn {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--gl);
+  width: 28px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.rsc {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: .95rem;
+  color: var(--w);
+  flex-shrink: 0;
+}
+
+.ri          { flex: 1; }
+.rnm         { font-family: var(--font-display); font-size: .9rem; }
+.rmt         { font-family: var(--font-sans); font-size: .55rem; color: var(--ik3); }
+
+/* Sello del autor */
+.sello {
+  border-top: 3px double var(--gd);
+  border-bottom: 3px double var(--gd);
+  padding: 2rem;
+  text-align: center;
+  background: var(--w);
+}
+
+.sr {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 1.5px solid var(--gd);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto .5rem;
+}
+.srl { font-family: var(--font-display); font-size: 1.5rem; color: var(--gd); }
+
+.snm {
+  font-family: var(--font-sans);
+  font-size: .52rem;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--ik3);
+}
+
+.stg { font-family: var(--font-display); font-size: 1rem; font-style: italic; margin: .3rem 0; }
+
+.sbio {
+  font-size: .82rem;
+  color: var(--ik3);
+  max-width: 380px;
+  margin: .3rem auto 0;
+  line-height: 1.75;
+}
+
+/* Pie de página */
+footer {
+  background: var(--ink);
+  color: rgba(255,255,255,.4);
+  padding: 1.1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-sans);
+  font-size: .55rem;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+.ftn { font-family: var(--font-display); color: var(--gd); font-size: .82rem; }

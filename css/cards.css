@@ -1,0 +1,105 @@
+/* === TARJETAS DE ESTABLECIMIENTO === */
+
+/* Colores de puntuación */
+.sh  { background: var(--grn); }
+.sm  { background: var(--gd); }
+.sl2 { background: var(--red); }
+
+/* Rejilla de tarjetas */
+.grd {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 1px;
+  background: var(--bd);
+}
+
+.cd {
+  background: var(--cr);
+  padding: 1.2rem;
+  transition: background .15s;
+  cursor: pointer;
+}
+.cd:hover { background: var(--w); }
+
+.cd-t {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: .4rem;
+}
+
+.csc {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--w);
+}
+
+.cn { font-family: var(--font-display); font-size: 1rem; line-height: 1.2; margin-bottom: .15rem; }
+.cl { font-family: var(--font-sans); font-size: .58rem; color: var(--ik3); }
+
+/* Etiquetas de categoría */
+.ctg { display: flex; gap: 3px; flex-wrap: wrap; margin: .4rem 0; }
+.tg {
+  font-family: var(--font-sans);
+  font-size: .5rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border: 1px solid var(--bd2);
+  border-radius: 2px;
+  color: var(--ik3);
+}
+.tg.g { border-color: var(--gd); color: var(--gd); }
+
+/* Bloque de reseñas */
+.rw {
+  background: var(--w);
+  border: 1px solid var(--bd);
+  margin-top: .5rem;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.rwh {
+  font-family: var(--font-sans);
+  font-size: .52rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  padding: .4rem .7rem;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.rwg { background: #F0FDF4; color: #166534; border-bottom: 1px solid #BBF7D0; }
+.rwb { background: #FEF2F2; color: #991B1B; border-bottom: 1px solid #FECACA; }
+.rwbd { padding: .5rem .7rem; font-size: .75rem; color: var(--ik3); line-height: 1.6; font-style: italic; }
+
+/* Enlacesexternos */
+.clk { display: flex; gap: .4rem; margin-top: .5rem; }
+.clka {
+  font-family: var(--font-sans);
+  font-size: .55rem;
+  color: var(--gd);
+  text-decoration: none;
+  padding: 2px 7px;
+  border: 1px solid var(--gl);
+  border-radius: 2px;
+  transition: all .15s;
+}
+.clka:hover { background: var(--gdm); }
+
+/* Mapa embebido */
+.cmp iframe {
+  width: 100%;
+  height: 110px;
+  border: none;
+  filter: grayscale(.5) contrast(.9);
+  margin-top: .5rem;
+}

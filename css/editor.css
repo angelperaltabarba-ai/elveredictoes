@@ -1,0 +1,106 @@
+/* === PANEL EDITORIAL (acceso privado) === */
+
+.ew { max-width: 780px; margin: 0 auto; padding: 1.5rem; }
+
+/* Panel genérico */
+.pnl {
+  background: var(--w);
+  border: 1px solid var(--bd);
+  padding: 1.1rem;
+  margin-bottom: .9rem;
+}
+
+.pt {
+  font-family: var(--font-sans);
+  font-size: .53rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--gd);
+  margin-bottom: .8rem;
+  font-weight: 600;
+}
+
+/* Rejilla de campos */
+.fgd { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin-bottom: .6rem; }
+.fg  { display: flex; flex-direction: column; gap: 3px; }
+.fu  { grid-column: 1 / -1; }
+
+/* Etiquetas y campos */
+label {
+  font-family: var(--font-sans);
+  font-size: .53rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ik3);
+  font-weight: 500;
+}
+
+input,
+textarea,
+select {
+  background: var(--of);
+  border: 1px solid var(--bd);
+  border-radius: 2px;
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: .88rem;
+  padding: 6px 8px;
+  width: 100%;
+  outline: none;
+  transition: border-color .2s;
+}
+input:focus,
+textarea:focus,
+select:focus { border-color: var(--gd); }
+
+textarea { resize: vertical; min-height: 55px; line-height: 1.5; }
+
+/* Acordeón */
+.ac { background: var(--of); border: 1px solid var(--bd); margin-bottom: .3rem; overflow: hidden; }
+.acH {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: .5rem .8rem;
+  cursor: pointer;
+  font-size: .82rem;
+}
+.acH:hover  { background: var(--of2); }
+.acB        { padding: .8rem; border-top: 1px solid var(--bd); display: none; }
+.acB.open   { display: block; }
+
+.adc { text-align: center; padding: .6rem 0 .2rem; }
+
+/* Panel IA (fondo oscuro) */
+.aib {
+  background: linear-gradient(135deg, var(--ink), #2A2520);
+  padding: 1.2rem;
+  margin-bottom: .9rem;
+  color: var(--w);
+  border-radius: 2px;
+}
+.aib .pt { color: var(--gd2); }
+
+.aid {
+  font-family: var(--font-sans);
+  font-size: .7rem;
+  color: rgba(255,255,255,.5);
+  line-height: 1.5;
+  margin-bottom: .7rem;
+}
+
+/* Salida de estado IA */
+.ais {
+  font-family: var(--font-sans);
+  font-size: .65rem;
+  padding: .5rem;
+  border-radius: 2px;
+  margin-top: .5rem;
+  line-height: 1.5;
+  max-height: 180px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+}
+.aok { background: rgba(22,163,74,.12);  color: #4ADE80; }
+.ald { background: rgba(37,99,235,.12);  color: #93C5FD; }
+.aer { background: rgba(220,38,38,.12);  color: #FCA5A5; }

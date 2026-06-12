@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Veredicto · Ángel Peralta Barba</title>
+
+  <!-- Fuentes externas -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS: base primero, luego por sección en orden del DOM -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pin.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/section.css">
+  <link rel="stylesheet" href="css/article.css">
+  <link rel="stylesheet" href="css/editor.css">
+</head>
+<body>
+
+  <!-- Modal PIN -->
+  <div class="pov" id="pov">
+    <div class="pbx">
+      <h3>Editor privado</h3>
+      <p>Introduce tu PIN</p>
+      <div class="pds">
+        <div class="pd" id="d0"></div>
+        <div class="pd" id="d1"></div>
+        <div class="pd" id="d2"></div>
+        <div class="pd" id="d3"></div>
+      </div>
+      <div class="pp">
+        <button class="ppk" onclick="pk('1')">1</button>
+        <button class="ppk" onclick="pk('2')">2</button>
+        <button class="ppk" onclick="pk('3')">3</button>
+        <button class="ppk" onclick="pk('4')">4</button>
+        <button class="ppk" onclick="pk('5')">5</button>
+        <button class="ppk" onclick="pk('6')">6</button>
+        <button class="ppk" onclick="pk('7')">7</button>
+        <button class="ppk" onclick="pk('8')">8</button>
+        <button class="ppk" onclick="pk('9')">9</button>
+        <button class="ppk" onclick="pk('←')">←</button>
+        <button class="ppk" onclick="pk('0')">0</button>
+        <button class="ppk w" onclick="document.getElementById('pov').classList.remove('show')">Cancelar</button>
+      </div>
+      <div class="pe" id="pe"></div>
+    </div>
+  </div>
+
+  <!-- Cabecera -->
+  <header class="mh">
+    <div class="mt">
+      <div class="ml">
+        <div class="md sn">Edición digital</div>
+      </div>
+      <div class="mc">
+        <div class="sname" onclick="goHome()">El Veredicto</div>
+        <div class="sby">por Ángel Peralta Barba · Huelva</div>
+      </div>
+      <div class="mr">
+        <div class="md sn" id="mhd"></div>
+        <div class="mw" id="mhw">⛅</div>
+      </div>
+    </div>
+    <nav class="mn-w">
+      <button class="mn on"  id="mn-home"       onclick="goHome()">Portada</button>
+      <button class="mn"     id="mn-articulos"  onclick="goSec('articulos')">Artículos</button>
+      <button class="mn"     id="mn-cronicas"   onclick="goSec('cronicas')">Crónicas</button>
+      <button class="mn"     id="mn-editoriales" onclick="goSec('editoriales')">Editoriales</button>
+      <button class="mn"     id="mn-rest"       onclick="goSec('rest')">Restaurantes</button>
+      <button class="mn"     id="mn-hotel"      onclick="goSec('hotel')">Hoteles</button>
+    </nav>
+  </header>
+
+  <!-- Vista: Portada -->
+  <div id="view-home" class="view active">
+    <div style="padding:1.5rem 2rem">
+      <div class="sl">Artículo del día</div>
+      <div id="hfeat"></div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0">
+        <div>
+          <div class="sl">Últimas crónicas</div>
+          <div id="hcron"></div>
+        </div>
+        <div>
+          <div class="sl">Últimos editoriales</div>
+          <div id="hedit"></div>
+        </div>
+      </div>
+
+      <div class="sl">Top 10 restaurantes</div>
+      <div id="hrest"></div>
+
+      <div style="margin-top:1.5rem">
+        <div class="sl">Top 10 hoteles</div>
+        <div id="hhotel"></div>
+      </div>
+    </div>
+
+    <div class="sello">
+      <div class="sr"><span class="srl">Á</span></div>
+      <div class="snm">Ángel Peralta Barba</div>
+      <div class="stg">Donde el periodismo veraz cobra importancia</div>
+      <p class="sbio">Onubense. Periodista. Crítico gastronómico y, sobre todo, honesto.</p>
+    </div>
+
+    <footer>
+      <div class="ftn">El Veredicto</div>
+      <div>© 2026 Ángel Peralta Barba · Huelva</div>
+    </footer>
+  </div>
+
+  <!-- Vista: Sección genérica (restaurantes / hoteles / artículos) -->
+  <div id="view-sec" class="view"></div>
+
+  <!-- Vista: Lector de artículo -->
+  <div id="view-art" class="view"></div>
+
+  <!-- Vista: Panel editorial -->
+  <div id="view-ed" class="view">
+    <div class="ew">
+      <h2 class="sf" style="font-size:1.2rem;margin-bottom:.2rem">Panel editorial</h2>
+      <p class="sn" style="font-size:.68rem;color:var(--ik3);margin-bottom:1rem">E·E·E para salir</p>
+
+      <!-- IA periodística -->
+      <div class="aib">
+        <div class="pt">✍️ IA periodística</div>
+        <p class="aid">Genera artículos con estilo joven y directo. La IA busca la última hora y redacta.</p>
+        <div style="display:flex;gap:.4rem;flex-wrap:wrap">
+          <select id="aiat" style="padding:5px 7px;border-radius:2px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:var(--w);font-family:'Inter',sans-serif;font-size:.68rem">
+            <option value="articulo">Artículo</option>
+            <option value="cronica">Crónica</option>
+            <option value="editorial">Editorial</option>
+          </select>
+          <input id="aitp" placeholder="Tema (vacío=última hora)" style="flex:1;min-width:120px;padding:5px 7px;border-radius:2px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:var(--w);font-family:'Inter',sans-serif;font-size:.68rem">
+          <button class="btn bg" id="aiab" onclick="aiArt()">✍️ Redactar</button>
+        </div>
+        <div id="aias"></div>
+      </div>
+
+      <!-- Gestor de artículos -->
+      <div class="pnl">
+        <div class="pt">Artículos / Crónicas / Editoriales</div>
+        <div id="arted"></div>
+        <div class="adc"><button class="btn bg" onclick="addArt()">+ Nuevo manual</button></div>
+      </div>
+
+      <!-- IA búsqueda de establecimientos -->
+      <div class="aib">
+        <div class="pt">🔍 IA — Buscar establecimientos</div>
+        <p class="aid">Busca restaurantes/hoteles y genera calificaciones editoriales propias.</p>
+        <div style="display:flex;gap:.4rem;flex-wrap:wrap">
+          <select id="ait2" style="padding:5px 7px;border-radius:2px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:var(--w);font-family:'Inter',sans-serif;font-size:.68rem">
+            <option value="rest">Restaurantes</option>
+            <option value="hotel">Hoteles</option>
+          </select>
+          <input id="aic2" placeholder="Ciudad" style="flex:1;min-width:100px;padding:5px 7px;border-radius:2px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.1);color:var(--w);font-family:'Inter',sans-serif;font-size:.68rem">
+          <button class="btn bg" id="aisb" onclick="aiSrch()">🔍 Buscar</button>
+        </div>
+        <div id="ais2"></div>
+      </div>
+
+      <!-- Gestor de establecimientos -->
+      <div class="pnl">
+        <div class="pt">Establecimientos</div>
+        <div id="ested"></div>
+      </div>
+
+      <div style="text-align:right;padding-bottom:1.5rem">
+        <button class="btn" onclick="lockEd()">Cerrar editor</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts: orden de dependencias → utils → data → nav → render → editor → ai → pin → arranque -->
+  <script src="js/utils.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/editor.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/pin.js"></script>
+  <script>renderHome();</script>
+</body>
+</html>
