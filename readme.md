@@ -20,7 +20,7 @@ Abre `http://localhost:3456` en el navegador. No hay build steps ni dependencias
 ## Acceso al panel editorial
 
 Pulsa la tecla **E tres veces seguidas** para abrir el modal de PIN.  
-El PIN por defecto es `1971`. Desde el panel puedes crear artículos manualmente o con la IA de Claude, y añadir/editar establecimientos.
+El panel está cerrado: no hay PIN y ningún código lo abre. Desde el panel puedes crear artículos manualmente o con la IA de Claude, y añadir/editar establecimientos.
 
 ## Estructura del proyecto
 

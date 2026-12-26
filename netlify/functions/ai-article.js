@@ -9,6 +9,9 @@ async function callClaude(apiKey, messages) {
 }
 
 exports.handler = async (event) => {
+  // Apagada: usaba la clave de Claude sin pedir permiso a quien la llamaba. Antes de quitar esta línea, exigir una sesión comprobada en el servidor.
+  return { statusCode: 403, body: JSON.stringify({ error: 'Función desactivada' }) };
+
   if (event.httpMethod !== 'POST') return { statusCode: 405, body: 'Method not allowed' };
   const apiKey = process.env.ANTHROPIC_API_KEY;
   if (!apiKey) return { statusCode: 500, body: JSON.stringify({ error: 'ANTHROPIC_API_KEY no configurada' }) };

@@ -1,5 +1,5 @@
 /* Constantes globales */
-const PIN = '1971';
+const PIN = null; // panel cerrado: ningún código lo abre
 const CN  = { articulo: 'Artículo', cronica: 'Crónica', editorial: 'Editorial' };
 const RC  = ['Calidad comida','Presentación','Servicio','Ambiente','Precio-calidad','Limpieza','Bebidas','Originalidad','Espera','General'];
 const HC  = ['Limpieza','Cama','Ubicación','Personal','Desayuno','Precio-calidad','Ruido','Instalaciones','WiFi','General'];
